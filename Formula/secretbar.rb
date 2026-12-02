@@ -1,8 +1,8 @@
 class Secretbar < Formula
   desc "Keychain and Secure Enclave store for secrets an agent uses by name"
   homepage "https://secretbar.github.io"
-  url "https://github.com/secretbar/secretbar/archive/refs/tags/v1.10.0.tar.gz"
-  sha256 "20d7aa37833935ae3abf0bd4ba8a043488d3ca7095b16af36531710d731fbc56"
+  url "https://github.com/secretbar/secretbar/archive/refs/tags/v1.11.0.tar.gz"
+  sha256 "feb823c7c1673d80c6944b0cdb4ff48000ce6133d3d21d76b2cc04ae6a771a75"
   license "MIT"
 
   depends_on :macos
